@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NanoBit - Игры</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="games">
+  <!-- Шапка сайта -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">NanoBit</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Открыть меню">☰</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="games.html">Игры</a>
+        <a href="news.html">Новости</a>
+        <a href="team.html">Команда</a>
+        <a href="jobs.html">Вакансии</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Основной контент страницы -->
+  <main class="section">
+    <div class="container">
+      <h1>Наши проекты</h1>
+
+      <div class="filter">
+        <label for="genreFilter">Фильтр по жанру:</label>
+        <select id="genreFilter">
+          <option value="all">Все</option>
+          <option value="platformer">Platformer</option>
+          <option value="adventure">Adventure</option>
+          <option value="rpg">RPG</option>
+          <option value="simulation">Simulation</option>
+          <option value="strategy">Strategy</option>
+        </select>
+      </div>
+
+      <div class="cards" id="gamesList">
+        <a class="card card-link game-card" href="scourgebringer.html" data-genre="platformer">
+          <div class="photo-slot"><img src="https://cdn1.epicgames.com/offer/c03a3687567a4cf3910ea5ec7279664e/d536fc52-f970-4df6-85ee-8460d24f513e-2560x1440-53ed06898f05cb70a58dcff472a21a25_2560x1440-53ed06898f05cb70a58dcff472a21a25" ></div>
+          <h3>ScourgeBringer</h3>
+          <p><strong>Жанр:</strong> Roguelite / Action Platformer</p>
+          <p><strong>Платформы:</strong> PC, Switch, PlayStation, Xbox</p></a>
+
+        <a class="card card-link game-card" href="inmost.html" data-genre="adventure">
+          <div class="photo-slot"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmkU8IjfzWOKPPnlc9YhXkh-yqMjgq-lBLmQ&s"></div>
+          <h3>Inmost</h3>
+          <p><strong>Жанр:</strong> Adventure / Puzzle Platformer</p>
+          <p><strong>Платформы:</strong> PC, Switch, PlayStation, Xbox</p></a>
+
+        <a class="card card-link game-card" href="unsighted.html" data-genre="rpg">
+          <div class="photo-slot"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLhIZRRotYe3Chaw73R7X4vKLua7JSFv27yA&s"></div>
+          <h3>Unsighted</h3>
+          <p><strong>Жанр:</strong> Action RPG</p>
+          <p><strong>Платформы:</strong> PC, Switch, PlayStation, Xbox</p></a>
+
+        <a class="card card-link game-card" href="eastward.html" data-genre="adventure">
+          <div class="photo-slot"><img src="https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000022882/e4ee0207d816aa773fb16bbe64f09db37b484f1fe91bb58b555c7d106262e3bc"></div>
+          <h3>Eastward</h3>
+          <p><strong>Жанр:</strong> Adventure RPG</p>
+          <p><strong>Платформы:</strong> PC, Switch</p></a>
+
+        <a class="card card-link game-card" href="children-of-morta.html" data-genre="rpg">
+          <div class="photo-slot"><img src="https://assets.nintendo.com/image/upload/q_auto/f_auto/ncom/en_US/dlc/switch-dlc/children-of-morta-dlc/rom-bundle/children-of-morta-complete-edition/image"></div>
+          <h3>Children of Morta</h3>
+          <p><strong>Жанр:</strong> Action RPG / Roguelite</p>
+          <p><strong>Платформы:</strong> PC, Switch, PlayStation, Xbox</p></a>
+
+        <a class="card card-link game-card" href="dome-keeper.html" data-genre="simulation">
+          <div class="photo-slot"><img src="https://cdn.mos.cms.futurecdn.net/iGAtenVsp9fSXApYN2PvdY.jpg"></div>
+          <h3>Dome Keeper</h3>
+          <p><strong>Жанр:</strong> Mining / Survival Simulation</p>
+          <p><strong>Платформы:</strong> PC, Switch</p></a>
+
+        <a class="card card-link game-card" href="sunless-skies.html" data-genre="strategy">
+          <div class="photo-slot"><img src="https://newcdn.igromania.ru/mnt/news/8/b/6/c/9/3/77762/f07a0ec0df133f4d_original.jpg"></div>
+          <h3>Sunless Skies</h3>
+          <p><strong>Жанр:</strong> Narrative Strategy / Exploration</p>
+          <p><strong>Платформы:</strong> PC, Switch, PlayStation, Xbox</p></a>
+
+        <a class="card card-link game-card" href="moonscars.html" data-genre="platformer">
+          <div class="photo-slot"><img src="https://gameguru.ru/media/screenshot/46533/ss_40b1a17a36341d10eb1fba041b3cde6732b8b3c8.1920x1080.jpg"></div>
+          <h3>Moonscars</h3>
+          <p><strong>Жанр:</strong> Action Platformer / Metroidvania</p>
+          <p><strong>Платформы:</strong> PC, Switch, PlayStation, Xbox</p></a>
+      </div>
+    </div>
+  </main>
+
+      <!-- Подвал сайта -->
+  <footer class="site-footer">
+    <div class="container footer-grid footer-grid-two">
+      <div class="footer-col">
+        <h3>NanoBit</h3>
+        <p>Делаем атмосферные игровые проекты с акцентом на стиль, геймплей и живой мир.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Контакты</h3>
+        <p>Email: hello@nanobit.studio</p>
+        <p>Telegram: @nanobit_studio</p>
+        <p>Москва, ул. Геймдизайна, 16</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 NanoBit. Все права защищены.</p>
+      <div class="footer-mini-links">
+        <a href="contacts.html">Связаться с нами</a>
+        <a href="news.html">Последние обновления</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
